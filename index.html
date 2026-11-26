@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petition for +84kg Weight Class Review — IPF</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 680px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1f2937;
+      background-color: #ffffff;
+    }
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 0.5rem;
+      color: #111827;
+    }
+    .note {
+      background: #fef3c7;
+      border-left: 4px solid #f59e0b;
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      margin: 20px 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #111827;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      margin: 10px 0 24px 0;
+      transition: background 0.15s ease;
+    }
+    .btn:hover {
+      background: #374151;
+    }
+    .fallback {
+      background: #f3f4f6;
+      padding: 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      margin-top: 20px;
+      word-break: break-word;
+    }
+    .preview {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 16px;
+      margin-top: 24px;
+      font-size: 0.92rem;
+      white-space: pre-wrap;
+      background: #fafafa;
+    }
+  </style>
+</head>
+<body>
+  <h1>Support the IPF +84kg Women's Weight Class Review</h1>
+  <p>Tap the button below to open your email app with a pre-filled message to the IPF Committee and Hannie Smith.</p>
+
+  <div class="note">
+    <strong>Before you hit send:</strong> Add your name at the bottom (and a line about why this matters to you, if you'd like) so your email is counted.
+  </div>
+
+  <a id="emailBtn" class="btn" href="#">Open Pre-Filled Email</a>
+
+  <div class="fallback">
+    <strong>Button didn't open your email app?</strong><br /><br />
+    <strong>To:</strong> hannie.smith@powerlifting.sport, office@powerlifting.sport<br />
+    <strong>BCC:</strong> beckyelizalifts@gmail.com<br />
+    <strong>Subject:</strong> Petition for +84kg review<br /><br />
+    Copy the message below and paste it into your email.
+  </div>
+
+  <div class="preview" id="emailPreview"></div>
+
+  <script>
+    const to = "hannie.smith@powerlifting.sport,office@powerlifting.sport";
+    const bcc = "beckyelizalifts@gmail.com";
+    const subject = "Petition for +84kg review";
+
+    const body = `Dear IPF Committee & Hannie Smith,
+
+I am writing to ask the IPF to review and expand the women's weight classes above 84kg.
+
+This issue is not unique to powerlifting. Across most major federations and strength sports, women's weight classes are lacking. As things stand, a wide range of women's bodyweights is grouped into one open-ended top class, which can discourage talented athletes from competing or continuing in the sport.
+
+As the largest and most recognised international federation, the IPF is in a unique position to lead on this. More women's classes would:
+
+- Create fairer competition and more meaningful podium opportunities
+- Encourage more women to enter and stay in the sport
+- Support athletes in training and competing at a bodyweight that is healthy and sustainable for them, rather than feeling pressure to cut or gain to fit a category
+- Set a positive example for other federations and strength sports
+
+I am adding my voice to the petition calling for this change, which you can view here:
+https://www.change.org/p/review-and-expand-female-weight-classes-above-84kg-in-ipf?source_location=signed_petition_home
+
+I would be grateful if the IPF would formally review its women's weight class structure and share what steps it can take to address this. Women in strength sports are growing in number and strength every year, and the right structure will help them become the strongest and healthiest athletes they can be.
+
+Thank you for your time and for your commitment to the sport.
+
+Kind regards,
+[Your Name]`;
+
+    const mailtoHref =
+      `mailto:${to}` +
+      `?bcc=${encodeURIComponent(bcc)}` +
+      `&subject=${encodeURIComponent(subject)}` +
+      `&body=${encodeURIComponent(body)}`;
+
+    document.getElementById("emailBtn").href = mailtoHref;
+    document.getElementById("emailPreview").textContent = body;
+  </script>
+</body>
+</html>
